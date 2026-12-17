@@ -1,0 +1,6 @@
+{
+  "name": "Elektron.az",
+  "description": "Azərbaycanda yeni və işlənmiş elektronika məhsullarının alqı-satqısı üçün müasir elan platforması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
